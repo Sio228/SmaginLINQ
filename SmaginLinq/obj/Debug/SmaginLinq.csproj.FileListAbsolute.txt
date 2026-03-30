@@ -1,0 +1,7 @@
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\bin\Debug\SmaginLinq.exe.config
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\bin\Debug\SmaginLinq.exe
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\bin\Debug\SmaginLinq.pdb
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\obj\Debug\SmaginLinq.csproj.AssemblyReference.cache
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\obj\Debug\SmaginLinq.csproj.CoreCompileInputs.cache
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\obj\Debug\SmaginLinq.exe
+C:\Users\305-9\Desktop\SmaginPr22\SmaginLinq\SmaginLinq\obj\Debug\SmaginLinq.pdb
